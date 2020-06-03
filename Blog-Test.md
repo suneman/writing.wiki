@@ -5,7 +5,7 @@ The last few months of social-distancing have forced all of us to escape from th
 
 The COVID-19 epidemic is an extraordinary moment for games, which have become more popular than ever before as people are turning to both new and familiar games to make up for the loss of physical activity and interaction that self-isolation is causing.
 
-![png](output_5_0.png)
+![png](https://raw.githubusercontent.com/SocialComplexityLab/writing/master/images/output_5_0.png)
 
 Even the World Health Organization (WHO) has teamed up with the gaming industry and started the promotional campaign [#PlayApartTogether](https://womenlovetech.com/gaming-industry-launches-playaparttogether-in-fight-against-covid-19/) in an effort to nudge people to stay at home and incorporate WHO information about COVID-19 into online games and platforms. This is a strong signal from the WHO, an organization which just last year included [gaming disorder](https://www.who.int/news-room/q-a-detail/gaming-disorder) in the 11th Revision of the International Classification of Diseases. 
 
