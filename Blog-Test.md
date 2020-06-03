@@ -1,11 +1,3 @@
-<style>
-.output_png {
-    display: table-cell;
-    text-align: center;
-    vertical-align: middle;
-}
-</style>
-
 # Escape from Covid island
 ## Online gaming as a getaway from the pandemic
 
